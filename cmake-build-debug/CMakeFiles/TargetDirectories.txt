@@ -1,0 +1,3 @@
+/Users/vlados/Desktop/UTM/Anu II/MN/MN Lab 4/MN CPP/cmake-build-debug/CMakeFiles/MN_CPP.dir
+/Users/vlados/Desktop/UTM/Anu II/MN/MN Lab 4/MN CPP/cmake-build-debug/CMakeFiles/edit_cache.dir
+/Users/vlados/Desktop/UTM/Anu II/MN/MN Lab 4/MN CPP/cmake-build-debug/CMakeFiles/rebuild_cache.dir
